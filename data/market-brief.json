@@ -1,34 +1,34 @@
 {
-  "updatedAt": "2026-11-28T02:28:32.101Z",
+  "updatedAt": "2026-11-29T09:45:15.566Z",
   "insights": [
     {
-      "topic": "Verified purchase volume",
-      "insight": "The 7-day window crossed 2,000 confirmed receipts for the first time on record, peaking at $87,942.39 GMV before rolloff — the second-highest 7-day GMV figure ever observed. This is deterministic purchase proof, not modeled intent.",
+      "topic": "Verified purchase proof vs. probabilistic targeting",
+      "insight": "Crinkl's confirmed receipts represent deterministic purchase evidence — a cryptographically verified transaction happened — versus the $5+ CPM probabilistic inference model the industry currently pays for. At $69K+ in 7-day GMV across 1,671–1,686 receipts, the pool is small but the signal quality has no structural equivalent in cookie-based targeting.",
       "magnitude": "high"
     },
     {
-      "topic": "Grocery dominance with high-value unknown segment",
-      "insight": "Grocery-supermarkets anchor the receipt pool at 28.3% of 14-day receipts, but the unattributed 'Unknown' category carries an $85.59 average ticket versus $45.07 for grocery — nearly double — signaling a high-value spend segment that remains unclassified and potentially underbid by category-targeted campaigns.",
+      "topic": "Grocery dominates receipt share; Unknown segment commands highest ticket",
+      "insight": "Grocery-supermarkets hold 28.3% of 14-day receipts (1,268 receipts / $57,157) but the unattributed 'Unknown' category averages $85.59 per receipt versus $45.07 for grocery — nearly 2x — flagging a high-value spend segment that remains unclassified and therefore untargeted by any current category buyer.",
       "magnitude": "high"
     },
     {
-      "topic": "Retailer concentration at mass and warehouse channels",
-      "insight": "Walmart (332 receipts), Kroger (154), and Costco (128) account for the three largest verified brand footprints in the 14-day window, confirming the receipt pool skews toward high-frequency, high-basket mass retail — the exact channel where cookieless targeting alternatives are most commercially relevant.",
+      "topic": "Settlement freeze vs. active receipt intake",
+      "insight": "Payouts (809) and total sats claimed (15,415,419) have been frozen across every observed heartbeat spanning weeks, while receipt accumulation continues uninterrupted — meaning the verified purchase data layer is live and growing, but the incentive settlement layer is structurally stalled with no observable resolution.",
       "magnitude": "high"
     },
     {
-      "topic": "Settlement freeze against active receipt intake",
-      "insight": "Payout count (809) and total sats claimed (15,415,419) have been frozen across every observed heartbeat while receipt accumulation continues uninterrupted past 107,500 cumulative receipts — the divergence between active data intake and frozen settlement is the primary structural risk signal for any brand considering this as a live data supply.",
-      "magnitude": "high"
-    },
-    {
-      "topic": "14-day GMV trajectory and $200K threshold behavior",
-      "insight": "The 14-day window has crossed $200,000 on four distinct reads, with the all-time high reaching $211,448.13 on 2026-11-26T20:15 — but UTC midnight rolloffs consistently pull the window below that threshold before recovery, meaning $200K is a recurring cycle ceiling, not a stable floor.",
+      "topic": "Geographic expansion reaching major metro coverage",
+      "insight": "Coverage cells grew from 19 to 20 aggregate metros in the observation window, with New York-Newark-Jersey City (CBSA 35620) confirmed as a recent addition — the largest U.S. DMA by ad spend, making it a material threshold for any brand marketer evaluating addressable reach.",
       "magnitude": "medium"
     },
     {
-      "topic": "Category diversification trend",
-      "insight": "Store entropy has reached 3.033 bits across 10 DKIM vendors spanning grocery, dining, department stores, gas, and convenience — the receipt pool is broadening across spend categories, which expands the addressable audience segments available for cookieless targeting use cases.",
+      "topic": "Category entropy rising; spend diversification confirmed",
+      "insight": "Store entropy reached 3.003–3.039 bits across 10 DKIM vendors and category entropy hit 2.928 bits, indicating the receipt pool is diversifying across spend types rather than concentrating — a structurally healthier signal for cross-category targeting use cases than a single-vertical dataset would produce.",
+      "magnitude": "medium"
+    },
+    {
+      "topic": "7-day GMV velocity recovering but below prior-week baseline",
+      "insight": "Week-over-week velocity sits at 0.66x — meaning current 7-day GMV is running at roughly two-thirds of the equivalent period one week prior — but acceleration has posted six consecutive positive heartbeats, suggesting the growth rate itself has turned even if absolute throughput has not yet recovered to parity.",
       "magnitude": "medium"
     }
   ]
