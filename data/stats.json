@@ -1,8 +1,10 @@
 {
-  "updatedAt": "2026-12-01T01:45:00.582Z",
-  "satsPerReceipt": 166,
+  "updatedAt": "2026-12-01T09:45:00.584Z",
+  "satsPerReceipt": 165,
   "lightningPayouts": 809,
   "totalSatsClaimed": 15415419,
-  "distributed": "$9,291",
-  "btcPrice": 60268.3
+  "distributed": "$9,323",
+  "btcPrice": 60475.575,
+  "trailing14dCents": "18144162",
+  "trailing14dReceipts": 4395
 }
