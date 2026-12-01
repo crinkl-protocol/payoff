@@ -1,17 +1,8 @@
 {
-  "updatedAt": "2026-11-30T17:45:17.390Z",
+  "updatedAt": "2026-12-01T01:45:00.582Z",
   "satsPerReceipt": 166,
   "lightningPayouts": 809,
   "totalSatsClaimed": 15415419,
   "distributed": "$9,291",
-  "btcPrice": 60268.3,
-  "trailing14dCents": "18789980",
-  "trailing14dReceipts": 4444,
-  "agentWallet": "USDEBT",
-  "agentReceipts": 15,
-  "agentSatsEarned": 2274,
-  "agentSatsPerReceipt": 166,
-  "walletTotalSpends": 475,
-  "walletEarnedSats": 54716,
-  "walletClaimedSats": 247758
+  "btcPrice": 60268.3
 }
