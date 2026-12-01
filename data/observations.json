@@ -1,4 +1,11 @@
 {
-  "updatedAt": "2026-12-01T09:45:00.600Z",
-  "observations": []
+  "updatedAt": "2026-12-01T17:45:00.164Z",
+  "observations": [
+    {
+      "ts": "2026-12-01T14:28:03.331Z",
+      "topic": "brand-list",
+      "magnitude": "medium",
+      "observation": "Whole Foods Market appeared in the thresholded top brand list this snapshot — the first grocery-chain entry visible in the public brand surface since the last brand-list delta. The 7-day rolling window moved from $63,873 to $64,879 on 1,667→1,694 receipts (+27 in the window), though velocity figures are provisional with only 9 receipts logged in the current incomplete UTC day vs a prior average of 296."
+    }
+  ]
 }
