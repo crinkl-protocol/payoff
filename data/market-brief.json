@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-11-30T17:45:17.387Z",
+  "updatedAt": "2026-12-02T01:45:18.197Z",
   "insights": [
     {
-      "topic": "Verified purchase pool scale",
-      "insight": "107,549 cumulative receipts confirmed against $5.1M+ in GMV represent a deterministic purchase dataset — not modeled intent, not clickstream inference. At current 14-day intake velocity (~4,400 receipts per window), the pool is compounding at a rate that makes it a credible alternative to probabilistic panel data.",
+      "topic": "Verified purchase proof vs. probabilistic targeting",
+      "insight": "The protocol is processing confirmed purchase receipts at a rate of roughly 19 receipts per 90-minute heartbeat during post-rolloff recovery — each one a cryptographically verified transaction, not an inferred intent signal. For brands paying $5+ CPM on probabilistic audience segments, this represents a structurally different data asset: deterministic proof of spend, not modeled behavior.",
       "magnitude": "high"
     },
     {
-      "topic": "Category mix as targeting signal",
-      "insight": "Grocery-supermarkets (26.9% of receipts), restaurants, department stores, and gas-convenience together account for the majority of the 14-day receipt pool, with entropy at 2.928 bits — meaning no single category dominates enough to skew audience composition. For brands seeking cross-category reach, the pool is structurally diverse rather than niche-concentrated.",
+      "topic": "Real consumer spend scale: $5.69M cumulative, $184K trailing 14 days",
+      "insight": "Cumulative verified GMV has reached $5.69M across receipts processed since January 2026, with $184,448.66 confirmed across 4,471 receipts in the trailing 14-day window as of Dec 1. That volume reflects an active, recurring consumer base generating auditable purchase signals — not panel estimates or modeled projections.",
       "magnitude": "high"
     },
     {
-      "topic": "Top-brand receipt concentration",
-      "insight": "Walmart (322 receipts), Kroger (149), and Costco (123) together represent roughly 13% of the 14-day receipt pool — indicating that mass-market grocery and club-store purchasers are the modal verified buyer in this dataset. Brands targeting household decision-makers or CPG adjacent audiences have a concrete demographic anchor here.",
+      "topic": "Grocery dominates the verified purchase pool",
+      "insight": "Grocery-supermarkets account for 26.6% of 14-day receipts (1,191 of 4,471) and $51,690.70 in verified GMV — the single largest category by both receipt count and spend. Walmart leads all brands at 314 receipts, followed by Kroger (150), Target (131), and Costco (120), giving CPG and grocery-adjacent brands a directly addressable, purchase-confirmed audience.",
+      "magnitude": "high"
+    },
+    {
+      "topic": "Category distribution is stable across five buckets",
+      "insight": "Grocery, restaurants, retail/department stores, gas/convenience, and an unknown segment have held consistent share across multiple rolling windows, with category entropy at 2.946 bits — a signal that the receipt pool is not concentrated in a single vertical. Brands in any of these five categories are working with a diversified, multi-occasion purchase dataset rather than a single-channel slice.",
       "magnitude": "medium"
     },
     {
-      "topic": "Settlement freeze vs. receipt intake divergence",
-      "insight": "Payouts are frozen at 809 total and 15.4M sats claimed — unchanged across weeks — while receipt intake continues uninterrupted. For brand marketers evaluating this as a data partnership, the verification and categorization layer is functioning; the question is whether the settlement freeze reflects an operational issue or a structural protocol constraint that could affect publisher-side incentives long-term.",
-      "magnitude": "high"
-    },
-    {
-      "topic": "Rolling GMV volatility from window mechanics",
-      "insight": "7-day GMV swings of $16K+ occur at UTC midnight window rollovers — a structural artifact, not demand signal. Marketers evaluating reach estimates or audience size from this protocol should anchor to recovery-arc reads (4–8 hours post-rolloff) rather than trough snapshots, which systematically understate the active pool.",
+      "topic": "Trailing 7-day GMV peaked above $91K in November — current read is mid-cycle trough",
+      "insight": "The 7-day window hit an all-time high of $91,360.96 on Nov 19, and crossed 2,000 receipts for the first time on Nov 26 ($87,942.39). Current 7-day GMV of $65,560 reflects a post-rolloff mechanical trough, not a demand drop — the same recovery pattern has repeated across every observed UTC midnight window shift, with steady intra-day rebuild confirmed.",
       "magnitude": "medium"
     },
     {
-      "topic": "Probabilistic-to-deterministic pricing gap",
-      "insight": "Standard programmatic CPMs run $5+ for audience segments built on behavioral inference; a verified receipt confirms a transaction occurred at a named merchant with a timestamped basket. The commercial case for paying a premium over probabilistic targeting is straightforward — the open question is whether this protocol can deliver verified data at scale and with settlement reliability before established receipt-data incumbents close the window.",
-      "magnitude": "high"
+      "topic": "Brand-level receipt visibility is threshold-gated and dynamic",
+      "insight": "Whole Foods, Trader Joe's, and Sam's Club each crossed the brand visibility threshold at distinct points in the trailing cycle, while Chase dropped below it — confirming that brand-level purchase concentration shifts week over week. For media planners, this means audience composition against specific retail brands is measurable and changes on a rolling basis, not locked to a static panel.",
+      "magnitude": "medium"
     }
   ]
 }

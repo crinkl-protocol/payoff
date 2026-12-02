@@ -1,23 +1,10 @@
 {
-  "updatedAt": "2026-12-01T17:45:00.145Z",
-  "verifiedReceipts": 110252,
-  "verifiedGMVCents": "569073595",
-  "verifiedGMV": "$5,690,735.95",
-  "verifiedGMVAlphaBaseCents": 43090798,
-  "verifiedGMVBetaCents": "525982797",
-  "verifiedGMVBetaStartDate": "2026-01-27",
+  "updatedAt": "2026-12-02T01:45:18.199Z",
   "satsPerReceipt": 165,
   "lightningPayouts": 809,
   "totalSatsClaimed": 15415419,
   "distributed": "$9,323",
   "btcPrice": 60475.575,
-  "trailing14dCents": "18444866",
-  "trailing14dReceipts": 4471,
-  "agentWallet": "USDEBT",
-  "agentReceipts": 15,
-  "agentSatsEarned": 2274,
-  "agentSatsPerReceipt": 165,
-  "walletTotalSpends": 476,
-  "walletEarnedSats": 54716,
-  "walletClaimedSats": 247758
+  "trailing14dCents": "17860286",
+  "trailing14dReceipts": 4252
 }
