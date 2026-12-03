@@ -1,34 +1,34 @@
 {
-  "updatedAt": "2026-12-02T01:45:18.197Z",
+  "updatedAt": "2026-12-03T09:45:14.199Z",
   "insights": [
     {
       "topic": "Verified purchase proof vs. probabilistic targeting",
-      "insight": "The protocol is processing confirmed purchase receipts at a rate of roughly 19 receipts per 90-minute heartbeat during post-rolloff recovery — each one a cryptographically verified transaction, not an inferred intent signal. For brands paying $5+ CPM on probabilistic audience segments, this represents a structurally different data asset: deterministic proof of spend, not modeled behavior.",
+      "insight": "Crinkl's cryptographically confirmed receipts represent a fundamentally different signal class than cookie-based inference: 111,087 receipts totaling $5.3M in confirmed lifetime GMV means the data asset is purchase-confirmed, not intent-estimated.",
       "magnitude": "high"
     },
     {
-      "topic": "Real consumer spend scale: $5.69M cumulative, $184K trailing 14 days",
-      "insight": "Cumulative verified GMV has reached $5.69M across receipts processed since January 2026, with $184,448.66 confirmed across 4,471 receipts in the trailing 14-day window as of Dec 1. That volume reflects an active, recurring consumer base generating auditable purchase signals — not panel estimates or modeled projections.",
+      "topic": "Grocery category dominance",
+      "insight": "Grocery-supermarkets lead all 14-day categories at 1,174 receipts and $53,152 — 26.7% of receipt volume — with Walmart (304), Kroger (141), and Aldi newly crossing the visibility threshold in consecutive snapshots, signaling a grocery-skewed user base with verified repurchase behavior.",
       "magnitude": "high"
     },
     {
-      "topic": "Grocery dominates the verified purchase pool",
-      "insight": "Grocery-supermarkets account for 26.6% of 14-day receipts (1,191 of 4,471) and $51,690.70 in verified GMV — the single largest category by both receipt count and spend. Walmart leads all brands at 314 receipts, followed by Kroger (150), Target (131), and Costco (120), giving CPG and grocery-adjacent brands a directly addressable, purchase-confirmed audience.",
-      "magnitude": "high"
-    },
-    {
-      "topic": "Category distribution is stable across five buckets",
-      "insight": "Grocery, restaurants, retail/department stores, gas/convenience, and an unknown segment have held consistent share across multiple rolling windows, with category entropy at 2.946 bits — a signal that the receipt pool is not concentrated in a single vertical. Brands in any of these five categories are working with a diversified, multi-occasion purchase dataset rather than a single-channel slice.",
+      "topic": "Rolling 7-day GMV recovery pattern",
+      "insight": "The 7-day window has recovered $3,710 and 103 receipts within four hours of the Dec 3 trough, replicating the same structural arc seen at every prior rolloff — suggesting a stable, habitual submitter base rather than one-time or campaign-driven volume.",
       "magnitude": "medium"
     },
     {
-      "topic": "Trailing 7-day GMV peaked above $91K in November — current read is mid-cycle trough",
-      "insight": "The 7-day window hit an all-time high of $91,360.96 on Nov 19, and crossed 2,000 receipts for the first time on Nov 26 ($87,942.39). Current 7-day GMV of $65,560 reflects a post-rolloff mechanical trough, not a demand drop — the same recovery pattern has repeated across every observed UTC midnight window shift, with steady intra-day rebuild confirmed.",
+      "topic": "Multi-retailer household reach",
+      "insight": "The top-brand list captures Walmart, Kroger, Target, Costco, and Sam's Club within a single 14-day window, indicating verified cross-retailer shopping behavior from the same user pool — the kind of household-level purchase truth that no single retailer's loyalty program can replicate.",
+      "magnitude": "high"
+    },
+    {
+      "topic": "Grocery chain brand rotation as demand signal",
+      "insight": "Whole Foods appeared Dec 1, Aldi appeared Dec 3, and Trader Joe's and Sam's Club have appeared in prior cycles — a rotation of distinct grocery chains through the threshold list points to a user base spanning both value and premium channels, relevant for CPG brands targeting across income segments.",
       "magnitude": "medium"
     },
     {
-      "topic": "Brand-level receipt visibility is threshold-gated and dynamic",
-      "insight": "Whole Foods, Trader Joe's, and Sam's Club each crossed the brand visibility threshold at distinct points in the trailing cycle, while Chase dropped below it — confirming that brand-level purchase concentration shifts week over week. For media planners, this means audience composition against specific retail brands is measurable and changes on a rolling basis, not locked to a static panel.",
+      "topic": "Receipt volume baseline vs. peak gap",
+      "insight": "Current 7-day receipt count of 1,657 sits 17% below the Nov 26 peak of 2,051 and 6% below the Dec 1 intra-day high of 1,768 — the gap between current baseline and observed ceiling represents the addressable scale headroom buyers should model against, not the current floor.",
       "magnitude": "medium"
     }
   ]
