@@ -1,34 +1,34 @@
 {
-  "updatedAt": "2026-12-03T09:45:14.199Z",
+  "updatedAt": "2026-12-04T17:45:14.407Z",
   "insights": [
     {
       "topic": "Verified purchase proof vs. probabilistic targeting",
-      "insight": "Crinkl's cryptographically confirmed receipts represent a fundamentally different signal class than cookie-based inference: 111,087 receipts totaling $5.3M in confirmed lifetime GMV means the data asset is purchase-confirmed, not intent-estimated.",
+      "insight": "Crinkl's 111,451 confirmed receipts representing $5.31M in cumulative GMV demonstrate the core value proposition: each record is cryptographic proof of a completed transaction, not an inferred intent signal — eliminating the fundamental reliability gap that plagues cookie-based and contextual targeting.",
       "magnitude": "high"
     },
     {
-      "topic": "Grocery category dominance",
-      "insight": "Grocery-supermarkets lead all 14-day categories at 1,174 receipts and $53,152 — 26.7% of receipt volume — with Walmart (304), Kroger (141), and Aldi newly crossing the visibility threshold in consecutive snapshots, signaling a grocery-skewed user base with verified repurchase behavior.",
-      "magnitude": "high"
-    },
-    {
-      "topic": "Rolling 7-day GMV recovery pattern",
-      "insight": "The 7-day window has recovered $3,710 and 103 receipts within four hours of the Dec 3 trough, replicating the same structural arc seen at every prior rolloff — suggesting a stable, habitual submitter base rather than one-time or campaign-driven volume.",
+      "topic": "7-day rolling throughput below peak but stabilizing",
+      "insight": "The 7-day window peaked at $91,360.96 / 1,772 receipts on Nov 19 and has settled into a $60K–$68K trough-to-peak cycle range in early December; velocity sits at 0.621x week-over-week but acceleration has been positive for multiple consecutive heartbeats, suggesting a floor rather than continued erosion.",
       "magnitude": "medium"
     },
     {
-      "topic": "Multi-retailer household reach",
-      "insight": "The top-brand list captures Walmart, Kroger, Target, Costco, and Sam's Club within a single 14-day window, indicating verified cross-retailer shopping behavior from the same user pool — the kind of household-level purchase truth that no single retailer's loyalty program can replicate.",
+      "topic": "Grocery-chain brand density at cycle high",
+      "insight": "Whole Foods, Aldi, Sam's Club, Trader Joe's, and Costco have all crossed the brand visibility threshold within the same rolling cycle — the densest grocery-chain surface observed to date — giving CPG and grocery marketers the first sustained multi-chain signal set for audience construction against verified basket data.",
       "magnitude": "high"
     },
     {
-      "topic": "Grocery chain brand rotation as demand signal",
-      "insight": "Whole Foods appeared Dec 1, Aldi appeared Dec 3, and Trader Joe's and Sam's Club have appeared in prior cycles — a rotation of distinct grocery chains through the threshold list points to a user base spanning both value and premium channels, relevant for CPG brands targeting across income segments.",
+      "topic": "Category distribution stable; grocery dominates verified basket",
+      "insight": "Grocery-supermarkets holds 26.9% of 14-day receipts ($51,371.55) with restaurants, department stores, and gas-convenience rounding out a five-category structure that has maintained entropy within a 2.93–3.03 bit range across all observed cycles — a stable foundation for cross-category attribution modeling.",
+      "magnitude": "high"
+    },
+    {
+      "topic": "Walmart-Kroger-Target concentration signals mass-market reach",
+      "insight": "The top three brands by receipt count — Walmart (319), Kroger (145), and Target (135) — represent the highest-frequency mass-market retail channels, confirming that the verified transaction base skews toward everyday spend categories where deterministic purchase data has the highest displacement value over probabilistic alternatives.",
       "magnitude": "medium"
     },
     {
-      "topic": "Receipt volume baseline vs. peak gap",
-      "insight": "Current 7-day receipt count of 1,657 sits 17% below the Nov 26 peak of 2,051 and 6% below the Dec 1 intra-day high of 1,768 — the gap between current baseline and observed ceiling represents the addressable scale headroom buyers should model against, not the current floor.",
+      "topic": "14-day rolloff recovery confirms data continuity pattern",
+      "insight": "The 14-day window dropped $18.2K at the Dec 4 00:17 rolloff trough before recovering $3.8K across the next four hours at a consistent $1K–$2.6K per two-hour increment — a repeating structural pattern that brands should model into any attribution window they anchor to this data stream.",
       "magnitude": "medium"
     }
   ]
