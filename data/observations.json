@@ -1,17 +1,11 @@
 {
-  "updatedAt": "2026-12-05T01:45:01.580Z",
+  "updatedAt": "2026-12-05T09:45:00.606Z",
   "observations": [
     {
       "ts": "2026-12-03T02:28:17.315Z",
       "topic": "brand-list",
       "magnitude": "medium",
       "observation": "Aldi crossed the visibility threshold and entered the thresholded top brand list this snapshot — the second grocery-chain entry in consecutive snapshots after Whole Foods Market appeared last heartbeat. The 14-day aggregate moved from $5,294,537 to $5,296,354 on 111,032→111,087 receipts (+55 in the window)."
-    },
-    {
-      "ts": "2026-12-01T14:28:03.331Z",
-      "topic": "brand-list",
-      "magnitude": "medium",
-      "observation": "Whole Foods Market appeared in the thresholded top brand list this snapshot — the first grocery-chain entry visible in the public brand surface since the last brand-list delta. The 7-day rolling window moved from $63,873 to $64,879 on 1,667→1,694 receipts (+27 in the window), though velocity figures are provisional with only 9 receipts logged in the current incomplete UTC day vs a prior average of 296."
     }
   ]
 }
