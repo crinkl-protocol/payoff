@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-06T01:45:14.399Z",
+  "updatedAt": "2026-12-06T09:45:00.355Z",
   "observations": [
+    {
+      "ts": "2026-12-06T02:28:21.177Z",
+      "topic": "brand-visibility",
+      "magnitude": "medium",
+      "observation": "Trader Joe's crossed the thresholded top-brand visibility floor this snapshot, appearing in the public brand list for the first time. The 14-day trailing window now shows 4,216 receipts (+59 from prior) and $170,128 in aggregate spend."
+    },
     {
       "ts": "2026-12-03T02:28:17.315Z",
       "topic": "brand-list",
