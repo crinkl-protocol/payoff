@@ -1,34 +1,34 @@
 {
-  "updatedAt": "2026-12-06T01:45:14.384Z",
+  "updatedAt": "2026-12-07T09:45:14.232Z",
   "insights": [
     {
-      "topic": "Verified purchase data at scale",
-      "insight": "Crinkl has processed 111,451+ cryptographically verified receipts representing $5.31M in confirmed GMV since January 2026 — each receipt is a deterministic purchase event, not a probabilistic inference, making this a direct alternative to modeled audience targeting.",
+      "topic": "Verified purchase velocity",
+      "insight": "The protocol is processing roughly 85 receipts and $3,000 in confirmed GMV every four hours at baseline, with intra-day peaks pushing 7-day windows above $68,900 — this is deterministic purchase proof at a pace that supports statistically meaningful audience segments, not edge-case pilots.",
       "magnitude": "high"
     },
     {
-      "topic": "Category targeting fidelity",
-      "insight": "Grocery-supermarkets (1,158 receipts, $49.6K), retail-department-stores (759 receipts, $31.9K), and restaurants-dining (838 receipts, $25.7K) are the three dominant verified purchase categories in the current 14-day window — category entropy is stable at 2.95 bits, meaning the distribution is consistent and forecastable for audience planning.",
+      "topic": "Cookieless signal quality gap",
+      "insight": "Every receipt in this dataset is cryptographically verified via DKIM at point of transaction, making it categorically different from probabilistic intent signals; the $5.31M cumulative GMV across 111,451 receipts represents confirmed consumer spend, not modeled likelihood.",
       "magnitude": "high"
     },
     {
-      "topic": "Weekly purchase velocity and trend",
-      "insight": "7-day GMV is running at $63K against a cycle peak of $91K recorded Nov 19, with week-over-week velocity at 0.609x — the network is below its high-water mark, which matters for brands evaluating audience pool depth before committing to verified-receipt targeting programs.",
+      "topic": "Category concentration for targeting",
+      "insight": "Grocery-supermarkets (25.7% of 14-day receipts, $46,703) and restaurants-dining (19.1% of receipts) consistently dominate the category mix — CPG and QSR brands targeting repeat purchase cycles have the densest verified audience pool here.",
       "magnitude": "high"
     },
     {
-      "topic": "Intra-day peak compression",
-      "insight": "Three consecutive sessions show declining intra-day GMV peaks: $68.4K (Dec 1) → $68.0K (Dec 3) → $66.4K (Dec 4), with Dec 5 currently tracking below all three — a pattern worth monitoring as a leading indicator of whether active submitter engagement is contracting.",
+      "topic": "Retailer reach across top brands",
+      "insight": "Walmart (312 receipts), Kroger (150), Target (146), Publix (117), and Costco (107) account for the majority of identified brand volume in the current 14-day window, with Lowe's crossing the visibility threshold as of Dec 7 — indicating the verified audience spans mass, grocery, club, and home improvement channels simultaneously.",
       "magnitude": "medium"
     },
     {
-      "topic": "Receipt-to-settlement conversion as engagement proxy",
-      "insight": "809 Lightning payouts have been claimed against 111,451+ receipts, with 15.4M sats settled — the low claim rate relative to receipt volume suggests the majority of submitters are transacting for non-monetary reasons, which has implications for the quality and authenticity of the underlying purchase signal.",
+      "topic": "Rolling window momentum post-plateau",
+      "insight": "The Dec 4–5 plateau near $66K in 7-day GMV resolved upward on Dec 6 to $68,961 — the strongest session close since Dec 1 — suggesting the post-Black Friday deceleration has stabilized rather than continued, which matters for brands sizing holiday retargeting budgets against live purchase data.",
       "magnitude": "medium"
     },
     {
-      "topic": "BTC price volatility and protocol resilience",
-      "insight": "BTC has dropped from $60K to $44.5K across four observed snapshots, yet the protocol has adjusted sats-per-receipt upward from 171 to 225 to maintain a stable fiat-equivalent reward floor — for brands, this confirms the incentive layer is designed to sustain submitter behavior through crypto market volatility.",
+      "topic": "Audience consistency across time windows",
+      "insight": "Category entropy has held within a tight 2.93–3.03 bit range across all observed cycles and store entropy is stable at 3.0 bits across 10 DKIM vendors, meaning the verified audience composition is not drifting — a prerequisite for reliable audience modeling that probabilistic panels rarely satisfy.",
       "magnitude": "medium"
     }
   ]

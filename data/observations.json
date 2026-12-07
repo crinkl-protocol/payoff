@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-07T01:45:02.133Z",
+  "updatedAt": "2026-12-07T09:45:14.258Z",
   "observations": [
+    {
+      "ts": "2026-12-07T02:28:12.230Z",
+      "topic": "brand-visibility",
+      "magnitude": "medium",
+      "observation": "Lowe's crossed the thresholded top-brand visibility floor this snapshot, appearing in the public brand list for the first time. Two home improvement chains (Lowe's and Home Depot) are now both visible in the top-brand list — the category has enough volume to surface two competing brands simultaneously."
+    },
     {
       "ts": "2026-12-06T14:28:05.283Z",
       "topic": "brand-visibility",
