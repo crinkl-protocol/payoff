@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-07T09:45:14.232Z",
+  "updatedAt": "2026-12-08T17:45:13.598Z",
   "insights": [
     {
-      "topic": "Verified purchase velocity",
-      "insight": "The protocol is processing roughly 85 receipts and $3,000 in confirmed GMV every four hours at baseline, with intra-day peaks pushing 7-day windows above $68,900 — this is deterministic purchase proof at a pace that supports statistically meaningful audience segments, not edge-case pilots.",
+      "topic": "Verified purchase volume baseline",
+      "insight": "Crinkl is processing roughly 85 receipts and $3,300 in confirmed GMV per 4-hour window, with cumulative lifetime GMV approaching $5.4M across 111,000+ receipts since January 2026 beta launch — a deterministic purchase signal corpus that probabilistic cookie-based targeting cannot replicate.",
       "magnitude": "high"
     },
     {
-      "topic": "Cookieless signal quality gap",
-      "insight": "Every receipt in this dataset is cryptographically verified via DKIM at point of transaction, making it categorically different from probabilistic intent signals; the $5.31M cumulative GMV across 111,451 receipts represents confirmed consumer spend, not modeled likelihood.",
+      "topic": "Weekly run rate and trend direction",
+      "insight": "The Dec 7 session closed at $71,965 in 7-day GMV — the highest confirmed weekly figure since the November peak period and the third consecutive session showing positive week-over-week acceleration, suggesting the post-holiday-peak decay has reversed.",
       "magnitude": "high"
     },
     {
-      "topic": "Category concentration for targeting",
-      "insight": "Grocery-supermarkets (25.7% of 14-day receipts, $46,703) and restaurants-dining (19.1% of receipts) consistently dominate the category mix — CPG and QSR brands targeting repeat purchase cycles have the densest verified audience pool here.",
+      "topic": "Intraday throughput pattern",
+      "insight": "A confirmed midday lull near 12:00–14:00 UTC produces single-digit receipt counts per 4-hour window, while afternoon and evening windows consistently carry the bulk of daily volume; brands running receipt-linked campaigns should weight activation windows accordingly.",
+      "magnitude": "medium"
+    },
+    {
+      "topic": "Top retailer concentration",
+      "insight": "Five brands — Walmart (313 receipts), Kroger (150), Target (143), Publix (118), and Costco (106) — dominate the 14-day receipt set, meaning a significant share of verified purchase intelligence is concentrated in mass grocery and club channels rather than specialty retail.",
+      "magnitude": "medium"
+    },
+    {
+      "topic": "Category and vendor stability",
+      "insight": "Five purchase categories and 10 DKIM-verified sender vendors have remained unchanged across all observed cycles, with category entropy holding in a narrow 2.93–3.03 bit range — indicating a structurally stable, repeatable signal rather than a skewed or volatile sample.",
+      "magnitude": "medium"
+    },
+    {
+      "topic": "Receipt-to-ad-spend value gap",
+      "insight": "The industry standard $5+ CPM buys probabilistic inference from behavioral proxies; each Crinkl receipt is a cryptographically confirmed transaction record, and at current throughput rates the corpus is growing by roughly 500 verified purchase events per day — a scale at which deterministic audience modeling becomes viable for mid-tier brand budgets.",
       "magnitude": "high"
-    },
-    {
-      "topic": "Retailer reach across top brands",
-      "insight": "Walmart (312 receipts), Kroger (150), Target (146), Publix (117), and Costco (107) account for the majority of identified brand volume in the current 14-day window, with Lowe's crossing the visibility threshold as of Dec 7 — indicating the verified audience spans mass, grocery, club, and home improvement channels simultaneously.",
-      "magnitude": "medium"
-    },
-    {
-      "topic": "Rolling window momentum post-plateau",
-      "insight": "The Dec 4–5 plateau near $66K in 7-day GMV resolved upward on Dec 6 to $68,961 — the strongest session close since Dec 1 — suggesting the post-Black Friday deceleration has stabilized rather than continued, which matters for brands sizing holiday retargeting budgets against live purchase data.",
-      "magnitude": "medium"
-    },
-    {
-      "topic": "Audience consistency across time windows",
-      "insight": "Category entropy has held within a tight 2.93–3.03 bit range across all observed cycles and store entropy is stable at 3.0 bits across 10 DKIM vendors, meaning the verified audience composition is not drifting — a prerequisite for reliable audience modeling that probabilistic panels rarely satisfy.",
-      "magnitude": "medium"
     }
   ]
 }
