@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T01:45:00.392Z",
+  "updatedAt": "2026-12-09T09:45:00.528Z",
   "observations": [
     {
       "ts": "2026-12-08T14:28:20.418Z",
@@ -18,12 +18,6 @@
       "topic": "brand-visibility",
       "magnitude": "medium",
       "observation": "EXCHANGE crossed the thresholded top-brand visibility floor this snapshot, appearing in the public brand list for the first time. The 14-day trailing window now shows 4,327 receipts (+16 from prior) and $174,456 in aggregate spend."
-    },
-    {
-      "ts": "2026-12-06T02:28:21.177Z",
-      "topic": "brand-visibility",
-      "magnitude": "medium",
-      "observation": "Trader Joe's crossed the thresholded top-brand visibility floor this snapshot, appearing in the public brand list for the first time. The 14-day trailing window now shows 4,216 receipts (+59 from prior) and $170,128 in aggregate spend."
     }
   ]
 }
