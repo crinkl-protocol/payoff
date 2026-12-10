@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-09T09:45:00.528Z",
+  "updatedAt": "2026-12-10T01:45:15.606Z",
   "observations": [
+    {
+      "ts": "2026-12-09T18:47:55.025Z",
+      "topic": "category-surface",
+      "magnitude": "medium",
+      "observation": "Restaurants & Dining crossed the suppression threshold and became visible in the 14-day trailing aggregate window this snapshot. The trailing window now sits at $166,429 on 4,147 receipts. Category entropy ticked up to 2.994 bits — the mix is marginally more diverse than last snapshot."
+    },
     {
       "ts": "2026-12-08T14:28:20.418Z",
       "topic": "DKIM vendor expansion",
@@ -12,12 +18,6 @@
       "topic": "brand-visibility",
       "magnitude": "medium",
       "observation": "Lowe's crossed the thresholded top-brand visibility floor this snapshot, appearing in the public brand list for the first time. Two home improvement chains (Lowe's and Home Depot) are now both visible in the top-brand list — the category has enough volume to surface two competing brands simultaneously."
-    },
-    {
-      "ts": "2026-12-06T14:28:05.283Z",
-      "topic": "brand-visibility",
-      "magnitude": "medium",
-      "observation": "EXCHANGE crossed the thresholded top-brand visibility floor this snapshot, appearing in the public brand list for the first time. The 14-day trailing window now shows 4,327 receipts (+16 from prior) and $174,456 in aggregate spend."
     }
   ]
 }

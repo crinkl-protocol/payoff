@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-08T17:45:13.598Z",
+  "updatedAt": "2026-12-10T01:45:15.590Z",
   "insights": [
     {
-      "topic": "Verified purchase volume baseline",
-      "insight": "Crinkl is processing roughly 85 receipts and $3,300 in confirmed GMV per 4-hour window, with cumulative lifetime GMV approaching $5.4M across 111,000+ receipts since January 2026 beta launch — a deterministic purchase signal corpus that probabilistic cookie-based targeting cannot replicate.",
+      "topic": "Verified purchase proof vs. probabilistic targeting",
+      "insight": "Crinkl's cryptographically verified receipts confirm purchases happened — not inferred from browse behavior. At $5.38M cumulative GMV across 113,236 receipts, the dataset represents a growing corpus of deterministic purchase signals that probabilistic cookie-based targeting cannot replicate.",
       "magnitude": "high"
     },
     {
-      "topic": "Weekly run rate and trend direction",
-      "insight": "The Dec 7 session closed at $71,965 in 7-day GMV — the highest confirmed weekly figure since the November peak period and the third consecutive session showing positive week-over-week acceleration, suggesting the post-holiday-peak decay has reversed.",
+      "topic": "Sustained weekly run rate entering holiday window",
+      "insight": "The 7-day GMV hit $74,427 on Dec 8 — the highest rolling-week figure since the late-November peak and roughly 81% of the all-time 7-day record of $91,361. With the week-over-week velocity gap narrowing across consecutive sessions, the platform is recovering volume heading into peak holiday spend.",
       "magnitude": "high"
     },
     {
-      "topic": "Intraday throughput pattern",
-      "insight": "A confirmed midday lull near 12:00–14:00 UTC produces single-digit receipt counts per 4-hour window, while afternoon and evening windows consistently carry the bulk of daily volume; brands running receipt-linked campaigns should weight activation windows accordingly.",
+      "topic": "Average ticket size and category mix",
+      "insight": "Average ticket across the Dec 4–8 window was $40.63, with grocery-supermarkets leading by receipt count (1,007 receipts / $44,584 over 14 days) and retail-department-stores leading by average ticket ($28,484 across 697 receipts, implying ~$40.87 per receipt). Restaurants and gas-convenience round out a five-category footprint that has remained structurally stable across all observed cycles.",
       "magnitude": "medium"
     },
     {
-      "topic": "Top retailer concentration",
-      "insight": "Five brands — Walmart (313 receipts), Kroger (150), Target (143), Publix (118), and Costco (106) — dominate the 14-day receipt set, meaning a significant share of verified purchase intelligence is concentrated in mass grocery and club channels rather than specialty retail.",
-      "magnitude": "medium"
-    },
-    {
-      "topic": "Category and vendor stability",
-      "insight": "Five purchase categories and 10 DKIM-verified sender vendors have remained unchanged across all observed cycles, with category entropy holding in a narrow 2.93–3.03 bit range — indicating a structurally stable, repeatable signal rather than a skewed or volatile sample.",
-      "magnitude": "medium"
-    },
-    {
-      "topic": "Receipt-to-ad-spend value gap",
-      "insight": "The industry standard $5+ CPM buys probabilistic inference from behavioral proxies; each Crinkl receipt is a cryptographically confirmed transaction record, and at current throughput rates the corpus is growing by roughly 500 verified purchase events per day — a scale at which deterministic audience modeling becomes viable for mid-tier brand budgets.",
+      "topic": "Walmart, Kroger, and Target dominate verified brand exposure",
+      "insight": "Over the trailing 14 days, Walmart leads with 313 verified receipts, followed by Kroger (148) and Target (135). Costco has held above 100 receipts across multiple snapshots, and both Lowe's and Home Depot surface simultaneously — confirming enough sustained home-improvement volume to support competitive spend analysis across two chains.",
       "magnitude": "high"
+    },
+    {
+      "topic": "Intraday purchase timing: evening window drives throughput",
+      "insight": "The 16:00–20:00 UTC window consistently carries the bulk of daily receipt volume — Dec 8 alone saw +$3,675 and +60 receipts in that four-hour span. Brands planning verified-receipt-based campaign attribution or audience activation should weight evening-window data most heavily for same-day signal freshness.",
+      "magnitude": "medium"
+    },
+    {
+      "topic": "Digital receipt vendor expansion broadens addressable signal",
+      "insight": "DKIM vendor coverage expanded from 10 to 19 following a Dec 8 digital receipt activation, increasing the store entropy baseline and broadening the pool of verifiable purchase events. For brands evaluating cookieless measurement infrastructure, this expansion directly widens the retailer footprint against which purchase verification can be matched.",
+      "magnitude": "medium"
     }
   ]
 }
