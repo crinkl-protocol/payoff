@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T01:45:15.606Z",
+  "updatedAt": "2026-12-10T06:48:25.163Z",
   "observations": [
     {
       "ts": "2026-12-09T18:47:55.025Z",
@@ -12,12 +12,6 @@
       "topic": "DKIM vendor expansion",
       "magnitude": "high",
       "observation": "Nine new DKIM vendors activated in a single snapshot: amazon.com, anthropic.com, email.openai.com, gamma.app, gumroad.com, openai.com, paddle.com, stripe.com, suno.com, tm1.openai.com. This is a category shift — prior vendors were physical retail (Walmart, Home Depot, Kroger); these are all digital/SaaS/AI-native receipts, suggesting a new intake channel or agent-driven submission wave."
-    },
-    {
-      "ts": "2026-12-07T02:28:12.230Z",
-      "topic": "brand-visibility",
-      "magnitude": "medium",
-      "observation": "Lowe's crossed the thresholded top-brand visibility floor this snapshot, appearing in the public brand list for the first time. Two home improvement chains (Lowe's and Home Depot) are now both visible in the top-brand list — the category has enough volume to surface two competing brands simultaneously."
     }
   ]
 }
