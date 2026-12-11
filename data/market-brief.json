@@ -1,34 +1,34 @@
 {
-  "updatedAt": "2026-12-10T01:45:15.590Z",
+  "updatedAt": "2026-12-11T09:45:14.803Z",
   "insights": [
     {
       "topic": "Verified purchase proof vs. probabilistic targeting",
-      "insight": "Crinkl's cryptographically verified receipts confirm purchases happened — not inferred from browse behavior. At $5.38M cumulative GMV across 113,236 receipts, the dataset represents a growing corpus of deterministic purchase signals that probabilistic cookie-based targeting cannot replicate.",
+      "insight": "Crinkl's cryptographically verified receipts confirm purchases happened — not inferred from browsing behavior. At $5.38M cumulative GMV across 113,236 receipts, this is a live, scaled alternative to the probabilistic signals that command $5+ CPM in programmatic markets.",
       "magnitude": "high"
     },
     {
-      "topic": "Sustained weekly run rate entering holiday window",
-      "insight": "The 7-day GMV hit $74,427 on Dec 8 — the highest rolling-week figure since the late-November peak and roughly 81% of the all-time 7-day record of $91,361. With the week-over-week velocity gap narrowing across consecutive sessions, the platform is recovering volume heading into peak holiday spend.",
+      "topic": "Sustained weekly run rate",
+      "insight": "The 7-day GMV window closed Dec 8 at $74,427 / 1,810 receipts — the highest confirmed session since late November — with a consistent evening throughput spike (16:00–20:00 UTC) carrying the bulk of daily volume. Brands planning time-sensitive activations should weight evening windows heavily.",
       "magnitude": "high"
     },
     {
-      "topic": "Average ticket size and category mix",
-      "insight": "Average ticket across the Dec 4–8 window was $40.63, with grocery-supermarkets leading by receipt count (1,007 receipts / $44,584 over 14 days) and retail-department-stores leading by average ticket ($28,484 across 697 receipts, implying ~$40.87 per receipt). Restaurants and gas-convenience round out a five-category footprint that has remained structurally stable across all observed cycles.",
+      "topic": "Category composition is stable and diversified",
+      "insight": "Across the trailing 14 days, five categories hold steady: grocery-supermarkets leads by receipt count (1,007 receipts / $44.3K), followed by restaurants, department stores, gas-convenience, and an unknown segment. No single category dominates, which means cross-category audience construction is viable without overfit.",
+      "magnitude": "high"
+    },
+    {
+      "topic": "Walmart, Kroger, Target, Publix, Costco are the top verified retailer signals",
+      "insight": "These five retailers account for the most verified receipts in the 14-day window, with Walmart at 313, Kroger 148, Target 135, Publix 115, and Costco 109. Brands competing in mass, grocery, or club channels have a confirmed data spine to build purchase-verified audiences against.",
+      "magnitude": "high"
+    },
+    {
+      "topic": "Home improvement is a two-chain signal",
+      "insight": "Both Lowe's and Home Depot surface simultaneously above the brand visibility floor in the current 14-day window — meaning home improvement purchase volume is large enough to distinguish competing chains, not just the category. For CPG and home-adjacent brands, this enables retailer-specific audience targeting rather than category-level proxies.",
       "magnitude": "medium"
     },
     {
-      "topic": "Walmart, Kroger, and Target dominate verified brand exposure",
-      "insight": "Over the trailing 14 days, Walmart leads with 313 verified receipts, followed by Kroger (148) and Target (135). Costco has held above 100 receipts across multiple snapshots, and both Lowe's and Home Depot surface simultaneously — confirming enough sustained home-improvement volume to support competitive spend analysis across two chains.",
-      "magnitude": "high"
-    },
-    {
-      "topic": "Intraday purchase timing: evening window drives throughput",
-      "insight": "The 16:00–20:00 UTC window consistently carries the bulk of daily receipt volume — Dec 8 alone saw +$3,675 and +60 receipts in that four-hour span. Brands planning verified-receipt-based campaign attribution or audience activation should weight evening-window data most heavily for same-day signal freshness.",
-      "magnitude": "medium"
-    },
-    {
-      "topic": "Digital receipt vendor expansion broadens addressable signal",
-      "insight": "DKIM vendor coverage expanded from 10 to 19 following a Dec 8 digital receipt activation, increasing the store entropy baseline and broadening the pool of verifiable purchase events. For brands evaluating cookieless measurement infrastructure, this expansion directly widens the retailer footprint against which purchase verification can be matched.",
+      "topic": "Average ticket is stable near $40",
+      "insight": "The Dec 4–8 net gain of $72,520 across 1,785 receipts implies an average ticket of ~$40.63, consistent with prior cycle readings. For brands evaluating audience quality, a $40 average verified transaction skews toward routine, frequent purchase occasions — not one-time or aspirational buys.",
       "magnitude": "medium"
     }
   ]
