@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-11T09:45:14.917Z",
+  "updatedAt": "2026-12-12T01:45:01.294Z",
   "observations": [
+    {
+      "ts": "2026-12-11T18:47:54.005Z",
+      "topic": "brand-list",
+      "magnitude": "medium",
+      "observation": "Trader Joe's crossed the thresholded visibility floor and entered the top brand list this snapshot. The 14-day trailing window now sits at $171,993 on 4,316 receipts — up from $168,724 on 4,254 receipts last heartbeat."
+    },
     {
       "ts": "2026-12-09T18:47:55.025Z",
       "topic": "category-surface",
       "magnitude": "medium",
       "observation": "Restaurants & Dining crossed the suppression threshold and became visible in the 14-day trailing aggregate window this snapshot. The trailing window now sits at $166,429 on 4,147 receipts. Category entropy ticked up to 2.994 bits — the mix is marginally more diverse than last snapshot."
-    },
-    {
-      "ts": "2026-12-08T14:28:20.418Z",
-      "topic": "DKIM vendor expansion",
-      "magnitude": "high",
-      "observation": "Nine new DKIM vendors activated in a single snapshot: amazon.com, anthropic.com, email.openai.com, gamma.app, gumroad.com, openai.com, paddle.com, stripe.com, suno.com, tm1.openai.com. This is a category shift — prior vendors were physical retail (Walmart, Home Depot, Kroger); these are all digital/SaaS/AI-native receipts, suggesting a new intake channel or agent-driven submission wave."
     }
   ]
 }
