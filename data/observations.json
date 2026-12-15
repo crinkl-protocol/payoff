@@ -1,4 +1,11 @@
 {
-  "updatedAt": "2026-12-15T01:45:01.316Z",
-  "observations": []
+  "updatedAt": "2026-12-15T09:45:00.263Z",
+  "observations": [
+    {
+      "ts": "2026-12-15T06:47:47.871Z",
+      "topic": "brand-list",
+      "magnitude": "medium",
+      "observation": "Whole Foods Market appeared in the thresholded top brand list this snapshot — first time visible in the public merchant summary. The 14-day trailing aggregate window moved to $180,275 on 4,402 receipts, up $1,030 and 29 receipts from the prior snapshot."
+    }
+  ]
 }
