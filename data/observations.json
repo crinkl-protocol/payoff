@@ -1,11 +1,4 @@
 {
-  "updatedAt": "2026-12-14T09:45:12.782Z",
-  "observations": [
-    {
-      "ts": "2026-12-11T18:47:54.005Z",
-      "topic": "brand-list",
-      "magnitude": "medium",
-      "observation": "Trader Joe's crossed the thresholded visibility floor and entered the top brand list this snapshot. The 14-day trailing window now sits at $171,993 on 4,316 receipts — up from $168,724 on 4,254 receipts last heartbeat."
-    }
-  ]
+  "updatedAt": "2026-12-15T01:45:01.316Z",
+  "observations": []
 }
