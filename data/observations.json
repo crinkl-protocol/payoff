@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-16T09:45:00.359Z",
+  "updatedAt": "2026-12-17T01:45:00.392Z",
   "observations": [
+    {
+      "ts": "2026-12-16T18:48:21.167Z",
+      "topic": "wallet-spends",
+      "magnitude": "medium",
+      "observation": "Wallet total spends crossed 500 this snapshot (from 499 to 500) — a round-number milestone for cumulative verified receipts on this wallet across all submission sources."
+    },
     {
       "ts": "2026-12-15T06:47:47.871Z",
       "topic": "brand-list",
