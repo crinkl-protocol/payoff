@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-17T01:45:00.392Z",
+  "updatedAt": "2026-12-17T09:45:16.116Z",
   "observations": [
+    {
+      "ts": "2026-12-17T06:48:03.146Z",
+      "topic": "brand-list",
+      "magnitude": "medium",
+      "observation": "Whole Foods Market appeared in the thresholded top brand list this snapshot — first time visible in the public merchant summary. The list is thresholded, so this reflects a volume crossing, not a single new receipt."
+    },
     {
       "ts": "2026-12-16T18:48:21.167Z",
       "topic": "wallet-spends",
       "magnitude": "medium",
       "observation": "Wallet total spends crossed 500 this snapshot (from 499 to 500) — a round-number milestone for cumulative verified receipts on this wallet across all submission sources."
-    },
-    {
-      "ts": "2026-12-15T06:47:47.871Z",
-      "topic": "brand-list",
-      "magnitude": "medium",
-      "observation": "Whole Foods Market appeared in the thresholded top brand list this snapshot — first time visible in the public merchant summary. The 14-day trailing aggregate window moved to $180,275 on 4,402 receipts, up $1,030 and 29 receipts from the prior snapshot."
     }
   ]
 }
