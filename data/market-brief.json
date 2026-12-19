@@ -1,34 +1,34 @@
 {
-  "updatedAt": "2026-12-17T09:45:16.100Z",
+  "updatedAt": "2026-12-19T17:45:13.506Z",
   "insights": [
     {
-      "topic": "Verified purchase proof vs. probabilistic targeting",
-      "insight": "Crinkl has confirmed $5.46M in cryptographically verified GMV across 115,041 receipts since January 2026 — each receipt is a deterministic purchase signal, not an inference. For marketers paying $5+ CPM to guess at intent, this corpus represents a structurally different data layer: proof of transaction, not prediction of behavior.",
+      "topic": "Verified purchase corpus scale",
+      "insight": "Crinkl has confirmed $5.46M in cumulative GMV across 115,041 cryptographically verified receipts since January 2026 — a corpus large enough to support statistically meaningful audience segmentation by retailer, category, and ticket size without probabilistic inference.",
       "magnitude": "high"
     },
     {
-      "topic": "7-day GMV trajectory and purchase velocity",
-      "insight": "The trailing 7-day GMV hit a cycle record of $79,828 on Dec 16 before overnight rollover compression — the fourth consecutive weekly session high, up from $67,608 on Dec 10. The consistent upward staircase in both GMV and receipt count signals a growing, engaged user base, not a one-time spike.",
+      "topic": "Deterministic vs. probabilistic targeting gap",
+      "insight": "The platform's core value proposition is measurable: advertisers currently pay $5+ CPM for inferred purchase intent, while a DKIM-verified receipt confirms a transaction actually occurred — the gap between inference and proof is where verified commerce data commands pricing power.",
       "magnitude": "high"
     },
     {
-      "topic": "Grocery and mass retail dominate the verified receipt corpus",
-      "insight": "Across the 14-day window, Walmart (360 receipts), Kroger (149), Target (132), and Costco (126) account for the bulk of brand-level volume, anchored in a grocery-supermarket category averaging a $41.49 ticket. CMOs in CPG, food and beverage, and household goods are looking at a dataset that mirrors their actual shopper base.",
+      "topic": "Grocery and dining dominate the verified receipt mix",
+      "insight": "Within the 14-day window, grocery-supermarkets lead at 1,179 receipts averaging $40.45 per ticket, followed by restaurants-dining at 919 receipts averaging $30.71 — CPG, QSR, and meal-kit brands have the most immediately addressable verified audience here.",
       "magnitude": "high"
     },
     {
-      "topic": "Restaurants and dining showing relative accumulation strength",
-      "insight": "Restaurants and dining is the only category showing relative accumulation against the Nov 26 peak — all other categories are compressing as older receipts roll off the trailing window. At 918 receipts and a $30.08 average ticket, this category's resilience suggests a dining-out consumer segment that is both active and recurring.",
+      "topic": "Digital-SaaS receipt expansion compressing average ticket",
+      "insight": "DKIM vendor coverage now includes Amazon, Anthropic, OpenAI, Paddle, Stripe, and Suno; as smaller-ticket digital receipts accumulate, the current ~$48 average ticket will compress — signaling a broadening audience profile beyond traditional retail and grocery.",
       "magnitude": "medium"
     },
     {
-      "topic": "Digital and SaaS receipt expansion will diversify the corpus",
-      "insight": "Crinkl's DKIM vendor expansion now includes Amazon, Anthropic, OpenAI, Paddle, Stripe, and Gumroad — meaning verified purchase data will extend beyond physical retail into subscriptions and digital goods. This broadens the addressable audience for performance marketers beyond grocery and into tech-adjacent consumer segments.",
+      "topic": "7-day GMV deceleration signal",
+      "insight": "The growth acceleration rate dropped to 0.81x at the Dec 19 snapshot after holding above 1.0x through Dec 18; if this deceleration persists through end of UTC day Dec 19, it marks a structural shift in intake velocity that warrants monitoring before committing to audience scale projections.",
       "magnitude": "medium"
     },
     {
-      "topic": "Brand visibility floor reveals real-world audience depth",
-      "insight": "Whole Foods, Safeway, Trader Joe's, and Circle K are oscillating near the 14-day brand visibility floor — entering and exiting the top list as receipts accumulate and roll off. This churn at the margin is a useful signal for brand marketers: it confirms genuine geographic and demographic breadth in the user base, not concentration in a single retail corridor.",
+      "topic": "Intraday accumulation pattern for campaign timing",
+      "insight": "Receipt intake is consistently front-loaded in the 16:00–20:00 UTC window, which delivers the largest daily volume gains; brands using this data for near-real-time campaign triggers should weight activation toward that window rather than treating intake as uniform across the day.",
       "magnitude": "medium"
     }
   ]
