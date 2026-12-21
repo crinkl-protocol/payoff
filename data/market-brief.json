@@ -1,34 +1,29 @@
 {
-  "updatedAt": "2026-12-19T17:45:13.506Z",
+  "updatedAt": "2026-12-21T01:45:11.977Z",
   "insights": [
     {
-      "topic": "Verified purchase corpus scale",
-      "insight": "Crinkl has confirmed $5.46M in cumulative GMV across 115,041 cryptographically verified receipts since January 2026 — a corpus large enough to support statistically meaningful audience segmentation by retailer, category, and ticket size without probabilistic inference.",
+      "topic": "Verified purchase data at scale",
+      "insight": "Crinkl has confirmed $5.59M in cumulative GMV across 118,165 cryptographically verified receipts since January 2026 — a corpus large enough to support statistically meaningful purchase-pattern analysis without probabilistic inference.",
       "magnitude": "high"
     },
     {
-      "topic": "Deterministic vs. probabilistic targeting gap",
-      "insight": "The platform's core value proposition is measurable: advertisers currently pay $5+ CPM for inferred purchase intent, while a DKIM-verified receipt confirms a transaction actually occurred — the gap between inference and proof is where verified commerce data commands pricing power.",
+      "topic": "Receipt vs. probabilistic targeting gap",
+      "insight": "The platform's core arbitrage is structural: advertisers currently pay $5+ CPM to infer purchase intent from behavioral signals, while a DKIM-verified receipt confirms a transaction actually occurred — the difference between a signal and a fact.",
       "magnitude": "high"
     },
     {
-      "topic": "Grocery and dining dominate the verified receipt mix",
-      "insight": "Within the 14-day window, grocery-supermarkets lead at 1,179 receipts averaging $40.45 per ticket, followed by restaurants-dining at 919 receipts averaging $30.71 — CPG, QSR, and meal-kit brands have the most immediately addressable verified audience here.",
+      "topic": "7-day GMV trajectory and deceleration risk",
+      "insight": "Current 7-day GMV of $71,001 sits at 0.777x the all-time peak of $91,361, with token acceleration at 1.002x — barely positive and showing a pattern of overnight compression followed by shallow midday recovery across Dec 19–20; not a confirmed break yet, but the Dec 20 midday increment ($47 across 4 receipts) is the shallowest on record.",
       "magnitude": "high"
     },
     {
-      "topic": "Digital-SaaS receipt expansion compressing average ticket",
-      "insight": "DKIM vendor coverage now includes Amazon, Anthropic, OpenAI, Paddle, Stripe, and Suno; as smaller-ticket digital receipts accumulate, the current ~$48 average ticket will compress — signaling a broadening audience profile beyond traditional retail and grocery.",
+      "topic": "Average ticket and category mix",
+      "insight": "The cumulative average transaction value is $47.28, consistent with a grocery-and-mixed-retail corpus; planned DKIM expansion into digital and SaaS receipts (Amazon, OpenAI, Stripe, Paddle) will compress this figure and broaden the addressable audience for brand advertisers beyond physical retail.",
       "magnitude": "medium"
     },
     {
-      "topic": "7-day GMV deceleration signal",
-      "insight": "The growth acceleration rate dropped to 0.81x at the Dec 19 snapshot after holding above 1.0x through Dec 18; if this deceleration persists through end of UTC day Dec 19, it marks a structural shift in intake velocity that warrants monitoring before committing to audience scale projections.",
-      "magnitude": "medium"
-    },
-    {
-      "topic": "Intraday accumulation pattern for campaign timing",
-      "insight": "Receipt intake is consistently front-loaded in the 16:00–20:00 UTC window, which delivers the largest daily volume gains; brands using this data for near-real-time campaign triggers should weight activation toward that window rather than treating intake as uniform across the day.",
+      "topic": "Predictable accumulation windows",
+      "insight": "Receipt intake follows a stable daily structure — primary accumulation between 16:00–20:00 UTC, a compressed midday lull, and an $8–16K overnight rollover drop — giving media planners a reliable cadence for when verified purchase signals refresh.",
       "magnitude": "medium"
     }
   ]
