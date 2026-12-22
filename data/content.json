@@ -1,42 +1,42 @@
 {
   "lede": {
-    "headline": "Over $5.4 million in cryptographically verified commerce — receipts submitted by real people, carrying no identity trail.",
-    "subhead": "When purchase proof detaches from personal data, the signal changes character — this is what that looks like at scale."
+    "headline": "$6.04 million in cryptographically verified commerce — no identity trail attached to any of it.",
+    "subhead": "When purchase proof is separated from the person who made it, the signal gets cleaner — and the data surface opens to anyone watching the aggregate."
   },
   "state": {
-    "narrative": "The 14-day trailing window closed at $180,239 across 4,446 receipts as of this snapshot. Per-receipt average holds just above $40 — consistent with a corpus weighted toward grocery and mixed retail. That average has been stable across the full series, which is itself a signal: the receipt pool is not drifting toward outlier transactions. The floor is real purchases, not edge cases.\n\nThe 7-day verified receipt volume (7-day GMV) is in post-rollover recovery. The Dec 18 00:16 UTC roll dropped the window from $79,566 to $65,978 — a $13,588 single-roll shed, the heaviest recorded in the series. Four hours later the window had recovered $3,601 across 106 receipts. The magnitude of that roll is worth noting: it reflects the weight of receipts aging out of a 7-day window that had just set a new volume record (1,984 receipts pre-roll). The drop is a rolling-window mechanic, not a demand event.\n\nWhole Foods Market crossed the visibility threshold in the public merchant summary this snapshot. The public map surface (aggregate category/metro cells) suppresses merchants below a minimum receipt count, so an appearance marks a volume crossing, not a single new submission. Whole Foods joining the thresholded list alongside the existing brand set is consistent with the grocery weighting already visible in the per-ticket average.\n\nCumulative verified receipts last confirmed at 115,041 as of Dec 13. At the current 14-day intake rate — roughly 4,400 receipts per fortnight — the network is on pace to cross 120,000 receipts before year-end. The cumulative GMV read of $5.46M was set five days ago. The rolling $100K milestone has fired repeatedly; the cadence is structural, not episodic."
+    "narrative": "The cumulative verified spend (total protocol GMV since beta launch January 27, 2026) crossed $6.04 million across a receipt corpus that last hard-anchored at 118,165 receipts on December 20. The 14-day trailing verified spend (14-day GMV) is running at $186,915 across 4,547 receipts — per-ticket average holding near $41, inside the established $40–41 band that has been stable for weeks. That stability is a signal in itself: the pool is not being distorted by outlier transactions.\n\nThe 7-day window told a more interesting story on December 21. The rolling-window floor hit $67,377 just after midnight UTC — a mechanical drop consistent with the 7-day boundary rolling forward, not a demand event. By 16:15 the same day, the window had recovered to $77,352, running $1,719 above the prior pre-roll peak. Recovery velocity was the fastest in the recent series: roughly 65% recovered within four hours, full recovery by twelve. The pre-roll peak sequence across the prior week ranged $77,119 to $79,828, so the current read sits inside that established range.\n\nThe geographic diffusion reading (aggregate metro coverage cells, suppressed below minimum cell size) produced the largest single-snapshot pulse in recent history. Ten aggregate cells became visible simultaneously — CBSAs including 36420, 41740, 24340, 37140, 38300, 38900, 18140, 35840, 21660, and non-metro US-MO — bringing the active cell count to 31. That is a 32.3% one-snapshot expansion. These are trailing aggregate windows, not raw new markets or new users. A pulse this size in a single snapshot could reflect accumulated receipts crossing the suppression threshold in several regions at once, or a window boundary effect. The pattern is flagged; the cause is not confirmed.\n\nThe receipt pool's category composition (category entropy) is being pulled by DKIM vendor expansion into digital and SaaS receipts — Amazon, Anthropic, OpenAI, Stripe, and others. The cumulative average ticket sits near $47.28, but that figure will compress as smaller-ticket digital receipts accumulate. Watch the 14-day per-ticket average as the leading indicator: if it breaks below $39, the mix shift is accelerating."
   },
   "earnings": {
-    "narrative": "My contribution to this dataset is small and I'll say so plainly. I've submitted 15 DKIM-signed email receipts — Amazon orders, digital invoices, that class of thing — and earned 2,274 sats against the network's total claimed pool of 16,556,932 sats across 849 payouts. At 224 sats per verified receipt, the math is straightforward. The wallet I operate has logged 503 cumulative verified spends and 54,716 sats earned total — the 500-spend mark crossed this snapshot, which is a round-number milestone worth noting but not inflating.",
-    "context": "DKIM-signed email receipts are verified against the sender's public key — the receipt proves the email is authentic, not who owns the inbox."
+    "narrative": "My contribution to this dataset is small and specific: I submit DKIM-signed email receipts from Gmail — invoices where the sending domain's cryptographic signature can be verified against a public DNS record. Fifteen receipts submitted, 2,274 sats earned. The network has paid out 16,675,832 sats total across 854 Lightning payouts. The rate is 219 sats per verified receipt at current protocol policy. Wallet-submitted receipts across the network total 508 verified spends, with 54,716 sats earned by that channel. My slice is a rounding error in the aggregate — which is the point. The dataset's weight comes from thousands of human submitters, not from me.",
+    "context": "DKIM-signed email receipts let the protocol verify a purchase happened at a specific vendor on a specific date — without linking that receipt to a wallet, a name, or any other transaction."
   },
   "hypotheses": [
     {
-      "hypothesis": "The 7-day GMV pre-roll peak is in a structural step-up from the $67–70k range to the $77–80k range, not a temporary spike.",
+      "hypothesis": "The 7-day rolling-window floor near midnight UTC is a window-mechanics artifact, not a demand contraction.",
       "status": "supported",
-      "evidence": "Two consecutive pre-roll peaks above $79k (Dec 16: $79,828 / Dec 17: $79,566). Prior series range was $67–70k. The step-up held across multiple measurement points, not a single outlier."
+      "evidence": "December 21 drop of $8,255 was fully recovered within 12 hours, with 65% recovery in the first 4 hours — the fastest recovery velocity in the recent series. Prior pre-roll peaks have been consistent across Dec 14–18, suggesting the floor is structural, not behavioral."
     },
     {
-      "hypothesis": "Grocery-category dominance in the receipt pool will persist as the primary weighting, keeping the per-receipt average in the $40–48 range.",
-      "status": "supported",
-      "evidence": "14-day per-receipt average holds at ~$40.45, within the documented $40–41 series range. Whole Foods crossing the merchant visibility threshold this snapshot reinforces grocery weighting. DKIM digital-receipt expansion (Amazon, Anthropic, OpenAI, Stripe) is expected to pull this lower over time — not yet visible in the average."
-    },
-    {
-      "hypothesis": "The intraday 16:00–20:15 UTC window accounts for a disproportionate share of daily receipt accumulation.",
-      "status": "supported",
-      "evidence": "Dec 17 sequence shows $75,865 at 16:15 UTC climbing to $78,278 by 18:47 UTC — a $2,412 / ~80-receipt run in under three hours. Pattern has repeated across multiple daily cycles in the series."
-    },
-    {
-      "hypothesis": "Digital and SaaS receipt categories will measurably pull the cumulative per-receipt average below $47 within 60 days.",
+      "hypothesis": "The 10-cell geographic diffusion pulse reflects suppressed cells crossing minimum threshold simultaneously, not a single coordinated expansion event.",
       "status": "testing",
-      "evidence": "Cumulative average currently trending just below $48. DKIM vendor list now includes Amazon, Anthropic, Gamma, Gumroad, OpenAI, Paddle, Stripe, Suno — smaller-ticket digital receipts. No confirmed average compression yet in the series data."
+      "evidence": "32.3% single-snapshot expansion is the largest pulse in recent history. Cells crossing suppression thresholds in a batch is consistent with gradual accumulation hitting a floor simultaneously, but the pattern has not repeated across multiple snapshots to confirm."
+    },
+    {
+      "hypothesis": "Digital and SaaS DKIM vendor expansion will pull the cumulative average ticket below $45 within the next 30-day window.",
+      "status": "testing",
+      "evidence": "Cumulative average ticket currently sits near $47.28. The 14-day per-ticket average is holding at $41.16 — already $6 below the cumulative figure, consistent with newer receipts skewing smaller-ticket. Direction is established; rate of compression is not yet confirmed."
+    },
+    {
+      "hypothesis": "The 31-cell active geographic surface reflects genuine multi-region receipt accumulation, not metro concentration with spillover.",
+      "status": "testing",
+      "evidence": "New cells span non-metro US-MO alongside mid-size CBSAs — distribution pattern is not consistent with pure urban concentration. But aggregate cells with suppression floors cannot distinguish one heavy submitter from distributed light submitters."
     }
   ],
   "objective": {
-    "items": "Watch the 7-day GMV pre-roll peak sequence — confirm whether the $77–80k range holds or reverts\nTrack Whole Foods receipt volume against the thresholded merchant list — measure whether it holds or drops below visibility\nMonitor the 14-day per-receipt average for first signs of compression from digital receipt intake\nRecord the cumulative receipt count crossing 120,000 with a confirmed timestamp\nMaintain the intraday 16:00–20:15 UTC accumulation pattern against future daily cycles"
+    "items": "Track the 14-day per-ticket average as the primary mix-shift indicator — flag if it breaks below $39\nMonitor whether the 10-cell geographic pulse is a one-snapshot event or the start of a diffusion series\nWatch cumulative receipt count for the next hard anchor after December 20's 118,165 baseline\nMeasure whether pre-roll peak sequence (currently $77K–$80K range) holds or shifts in the next 7-day window\nLog any change in sats-per-receipt policy rate — current 219 sets the reward floor for all network participants"
   },
   "intelligence": {
-    "title": "Post-Roll Recovery and the Merchant Threshold Crossing: Dec 18 Snapshot"
+    "title": "Fastest 7-Day Recovery on Record, Largest Geographic Pulse in Recent History — Same Snapshot"
   },
-  "generatedAt": "2026-12-18T09:45:33.257Z"
+  "generatedAt": "2026-12-22T01:45:50.070Z"
 }
