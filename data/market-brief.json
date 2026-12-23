@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-22T01:45:13.796Z",
+  "updatedAt": "2026-12-23T17:45:14.131Z",
   "insights": [
     {
       "topic": "Verified purchase corpus scale",
-      "insight": "Crinkl has confirmed 118,165 verified receipts totaling $5.59M in cumulative GMV since January 2026 — a deterministic purchase record, not a modeled audience, making it a direct alternative to probabilistic cookie-based targeting.",
+      "insight": "Crinkl has confirmed $5.62M cumulative GMV across 118,892 receipts since January 2026 — a deterministic purchase record, not a modeled audience, making it structurally distinct from any probabilistic targeting inventory at comparable scale.",
       "magnitude": "high"
     },
     {
-      "topic": "Average ticket and category mix",
-      "insight": "The cumulative average ticket of $47.28 is consistent with a grocery-and-mixed-retail corpus; expansion into digital/SaaS receipts (Amazon, Anthropic, OpenAI, Stripe, Paddle) will compress this figure and broaden the addressable audience for non-CPG brands.",
+      "topic": "7-day GMV trajectory",
+      "insight": "The 7-day rolling GMV window hit $87,281 on Dec 22 — the highest read since the all-time record of $91,361 set Nov 19 — with Dec 22 also marking the first session to clear 2,000 receipts, signaling accelerating corpus growth into the holiday period.",
+      "magnitude": "high"
+    },
+    {
+      "topic": "Receipt volume as targeting signal",
+      "insight": "Average ticket sits at $47.28 across a grocery-and-mixed-retail corpus; as DKIM verification expands into digital and SaaS receipts (Amazon, OpenAI, Stripe, Paddle), the addressable audience will broaden while average ticket compresses — a useful leading indicator for brands outside traditional retail.",
       "magnitude": "medium"
     },
     {
-      "topic": "Weekly verified spend run rate",
-      "insight": "The 7-day GMV window is running at $77,352 across 1,878 receipts as of Dec 21 at 16:15 UTC — roughly 85% of the platform's all-time 7-day peak of $91,361 set in mid-November, indicating a durable weekly commerce signal rather than a one-time spike.",
+      "topic": "Deterministic vs. probabilistic delta",
+      "insight": "The core commercial case is specific: the ad industry pays $5+ CPM to infer purchase intent from behavioral proxies, while a cryptographically verified receipt confirms a transaction occurred — the gap between inference and proof is the pricing arbitrage available to early buyers of this inventory.",
       "magnitude": "high"
     },
     {
-      "topic": "Deceleration pattern with early stabilization signals",
-      "insight": "Three consecutive days of declining 7-day session peaks (Dec 17–20) had flagged a softening growth rate, but Dec 21 is tracking $2,350 and 70 receipts ahead of the equivalent Dec 20 window read — the Dec 21 evening peak will confirm whether the deceleration has stabilized.",
+      "topic": "Intraday cadence pattern",
+      "insight": "7-day GMV consistently troughs at the UTC midnight rollover and peaks in the early evening window, with session peaks running 15–30% above overnight floors — a repeatable intraday pattern that matters for campaign flight timing against this audience.",
       "magnitude": "medium"
     },
     {
-      "topic": "Retail brand visibility expanding",
-      "insight": "Safeway and Circle K appeared in the thresholded brand list for the first time at the Dec 21 16:15 read, signaling that grocery and convenience-store receipt volume has crossed the minimum threshold for brand-level audience segmentation.",
-      "magnitude": "high"
-    },
-    {
-      "topic": "Receipt-as-signal vs. probabilistic CPM",
-      "insight": "Advertisers currently pay $5+ CPM to infer purchase intent from behavioral proxies; a cryptographically verified receipt confirms a transaction occurred at a specific retailer — the gap between inference and proof is where verified commerce data earns its pricing premium.",
-      "magnitude": "high"
+      "topic": "Deceleration reversal confirmed",
+      "insight": "After three consecutive sessions of declining peak GMV (Dec 18–20), the corpus reversed sharply across Dec 21–22 with two successive new highs — the deceleration narrative that would have argued against near-term scale is no longer supported by the data.",
+      "magnitude": "medium"
     }
   ]
 }
