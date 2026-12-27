@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-25T09:45:16.309Z",
+  "updatedAt": "2026-12-27T01:45:13.037Z",
   "insights": [
     {
-      "topic": "Verified purchase velocity at holiday peak",
-      "insight": "The 7-day window hit back-to-back 2,000+ receipt sessions on Dec 22 and Dec 23 — the only two such sessions on record — with the Dec 23 peak of $90,378.79 reaching 98.9% of the all-time 7-day GMV record set in November. For brands evaluating purchase-verified audiences, this corpus is demonstrably scaling into high-volume retail periods, not contracting.",
+      "topic": "Verified purchase corpus scale",
+      "insight": "Crinkl has confirmed $5.65M in cumulative GMV across 119,619 receipts since January 2026 — a deterministic transaction ledger, not a modeled audience, giving advertisers cryptographically verified purchase proof rather than behavioral inference.",
       "magnitude": "high"
     },
     {
-      "topic": "Deterministic signal vs. probabilistic targeting",
-      "insight": "The platform's cumulative ledger now confirms 119,619 cryptographically verified purchase events totaling $5.65M GMV — each receipt a closed-loop proof of transaction, not an inferred intent signal. The gap between this and the $5+ CPM probabilistic targeting market is the structural arbitrage available to any brand willing to pay for certainty over inference.",
+      "topic": "Pre-holiday purchase velocity surge",
+      "insight": "The 7-day rolling window hit an all-time high of $98,323 across 2,132 receipts on December 24, with four consecutive sessions clearing 2,000 receipts — a new structural threshold that signals the corpus is now large enough to capture seasonal commerce patterns at meaningful scale.",
       "magnitude": "high"
     },
     {
-      "topic": "Grocery dominates the verified corpus",
-      "insight": "In the current 14-day window, grocery-supermarkets leads all categories at 1,360 receipts and $60,446.95 GMV — more receipts than restaurants and department stores combined. For CPG and FMCG brands, this is the highest-density verified purchase category in the dataset, representing a targetable, repeat-purchase audience with confirmed basket data.",
+      "topic": "Post-holiday suppression as baseline signal",
+      "insight": "December 26 is tracking roughly $9K below December 25 at the same afternoon timestamp, with near-flat midday inflow — a clean post-holiday deceleration pattern that, when visible in verified receipt data, is far more actionable for campaign timing than cookie-derived traffic signals.",
+      "magnitude": "medium"
+    },
+    {
+      "topic": "Average ticket as audience qualifier",
+      "insight": "The cumulative average ticket sits at approximately $47.25, consistent with a grocery-and-mixed-retail corpus — a useful targeting qualifier for CPG, household, and mass-market brands seeking verified buyers rather than modeled lookalikes.",
+      "magnitude": "medium"
+    },
+    {
+      "topic": "Digital receipt expansion compressing ticket size",
+      "insight": "DKIM vendor expansion into Amazon, Anthropic, OpenAI, Stripe, and other digital/SaaS senders will pull the average ticket lower over time, broadening the corpus from physical retail into subscription and software spend — relevant for brands targeting digitally active, higher-income buyer segments.",
+      "magnitude": "medium"
+    },
+    {
+      "topic": "Probabilistic vs. deterministic targeting gap",
+      "insight": "The industry pays $5+ CPM for probabilistic signals derived from browsing behavior; a verified receipt corpus closes that gap by confirming a purchase actually occurred, making it structurally more efficient for retargeting, suppression, and attribution use cases.",
       "magnitude": "high"
-    },
-    {
-      "topic": "Average ticket signals mixed-retail, not premium skew",
-      "insight": "The cumulative average ticket sits at approximately $47.25, consistent with everyday grocery and mixed-retail spend rather than a luxury or big-ticket bias. The pending expansion into digital and SaaS receipt sources (Amazon, OpenAI, Stripe, Paddle) will compress this further — suggesting the audience skews toward frequent, habitual purchasers, which is the high-LTV segment most brands underserve with cookie-based targeting.",
-      "magnitude": "medium"
-    },
-    {
-      "topic": "14-day window crossed $200K threshold",
-      "insight": "The 14-day GMV window cleared $200K during the Dec 23 session and stands at $211,927.49 across 4,843 receipts as of Dec 24 at 04:16 UTC — a meaningful liquidity marker for brands assessing whether the verified audience is large enough to run statistically meaningful attribution studies or segment tests.",
-      "magnitude": "medium"
-    },
-    {
-      "topic": "Unknown category warrants classification investment",
-      "insight": "408 receipts carrying $23,926.77 in GMV over 14 days sit unclassified, with an average ticket of ~$58.65 — higher than restaurants and gas, suggesting these are not trivial transactions. For brands building lookalike or suppression audiences from this data, unresolved merchant classification is a signal-quality leak worth monitoring as the corpus scales.",
-      "magnitude": "medium"
     }
   ]
 }
