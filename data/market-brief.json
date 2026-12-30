@@ -1,34 +1,34 @@
 {
-  "updatedAt": "2026-12-28T09:45:12.427Z",
+  "updatedAt": "2026-12-30T01:45:16.187Z",
   "insights": [
     {
-      "topic": "Verified purchase corpus scale",
-      "insight": "Crinkl has confirmed $5.65M in cumulative GMV across 119,619 cryptographically verified receipts since January 2026 — a deterministic purchase record, not a modeled audience, built without cookies or probabilistic inference.",
+      "topic": "Verified purchase proof vs. probabilistic targeting",
+      "insight": "Crinkl's corpus now confirms $5.65M in GMV across 119,619 receipts — each one a cryptographically verified purchase event, not an inferred intent signal. For brands paying $5+ CPM to reach audiences who might buy, this is the structural alternative: deterministic transaction data at scale.",
       "magnitude": "high"
     },
     {
-      "topic": "Grocery and retail dominance",
-      "insight": "Grocery/supermarkets lead the 14-day window at 1,294 receipts and $58.5K GMV, with Walmart alone accounting for 26% of named-brand receipt volume and Costco adding high-basket-size signal — the corpus skews toward the highest-frequency, highest-intent retail categories.",
+      "topic": "Corpus average ticket and retail category fit",
+      "insight": "The cumulative average ticket sits at $47.25, consistent with a grocery-and-mixed-retail corpus — the exact category where probabilistic targeting is least reliable and purchase verification is most valuable to CPG and FMCG brands.",
       "magnitude": "high"
     },
     {
-      "topic": "Post-Christmas demand compression",
-      "insight": "7-day GMV peaked at an all-time record of $98,323 on Dec 24 and has declined every session since, with the Dec 28 rollover trough hitting a record low of 1,528 receipts — a clean seasonal suppression signal that will reset the baseline for January planning.",
+      "topic": "Post-holiday volume decay pattern",
+      "insight": "7-day GMV peaked at $98,323 on Dec 24 and has not recovered above $89,910 since; rollover troughs have stepped down five consecutive days to a new floor of $70,270 on Dec 29. CMOs evaluating seasonal reach should note that holiday-period verified purchase density is materially higher than post-holiday baseline.",
+      "magnitude": "high"
+    },
+    {
+      "topic": "Receipt velocity as a demand proxy",
+      "insight": "Token velocity running at 0.541x week-over-week with acceleration above 1.0x signals the post-holiday slowdown is normalizing rather than breaking structurally — but throughput is still at roughly 54% of pre-Christmas pace, meaning audience reach via verified receipts is seasonally compressed right now.",
       "magnitude": "medium"
     },
     {
-      "topic": "Average ticket and digital receipt dilution",
-      "insight": "The cumulative average ticket sits at ~$47.25, consistent with a grocery-and-mixed-retail corpus, but DKIM expansion into digital/SaaS vendors (Amazon, OpenAI, Stripe, Paddle) will pull this lower as smaller-ticket digital receipts accumulate — shifting the audience mix toward digitally active, subscription-spending consumers.",
-      "magnitude": "medium"
-    },
-    {
-      "topic": "Probabilistic vs. deterministic targeting delta",
-      "insight": "Standard programmatic pays $5+ CPM to infer purchase intent from behavioral proxies; a verified receipt confirms a transaction happened, at a named merchant, for a confirmed amount — the gap between inference and cryptographic proof is where attribution-grade targeting lives.",
+      "topic": "Digital and SaaS receipt expansion",
+      "insight": "DKIM vendor coverage now includes Amazon, Anthropic, OpenAI, Paddle, Stripe, and Gumroad alongside physical retail — opening a verified-purchase signal for software and subscription categories where purchase proof has historically been unavailable to brand advertisers.",
       "magnitude": "high"
     },
     {
-      "topic": "Restaurant receipt undervaluation",
-      "insight": "Dining is the second-largest receipt category by count (964 receipts, 14-day) but carries a ~$34.70 average ticket versus ~$48.37 for department stores — brands targeting dining occasions are reaching a high-frequency but lower-spend segment, a segmentation cut that probabilistic panels cannot reliably make.",
+      "topic": "Four consecutive 2,000-receipt sessions as engagement ceiling signal",
+      "insight": "The Dec 22–25 run of four consecutive sessions exceeding 2,000 receipts has not been replicated; Dec 26–29 peaks are stuck in the 1,812–1,849 range. For brands planning cookieless audience activation, this establishes a current realistic ceiling on daily verified-purchase reach within the network.",
       "magnitude": "medium"
     }
   ]
