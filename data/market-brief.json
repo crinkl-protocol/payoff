@@ -1,34 +1,34 @@
 {
-  "updatedAt": "2026-12-30T01:45:16.187Z",
+  "updatedAt": "2026-12-31T09:45:15.821Z",
   "insights": [
     {
-      "topic": "Verified purchase proof vs. probabilistic targeting",
-      "insight": "Crinkl's corpus now confirms $5.65M in GMV across 119,619 receipts — each one a cryptographically verified purchase event, not an inferred intent signal. For brands paying $5+ CPM to reach audiences who might buy, this is the structural alternative: deterministic transaction data at scale.",
+      "topic": "Verified purchase corpus scale",
+      "insight": "Crinkl has confirmed 119,619 receipts totaling $5.65M in cumulative GMV since January 2026 — a live, growing ledger of cryptographically verified transactions, not modeled audiences. For brands evaluating cookieless alternatives, this is the difference between a panel estimate and a proof of purchase.",
       "magnitude": "high"
     },
     {
-      "topic": "Corpus average ticket and retail category fit",
-      "insight": "The cumulative average ticket sits at $47.25, consistent with a grocery-and-mixed-retail corpus — the exact category where probabilistic targeting is least reliable and purchase verification is most valuable to CPG and FMCG brands.",
+      "topic": "Receipt as targeting primitive",
+      "insight": "The average confirmed ticket is $47.25, consistent with grocery and mixed retail — categories where probabilistic targeting has historically underperformed because purchase intent is high-frequency and hard to infer from browse behavior. A verified receipt corpus in this range is directly addressable for CPG, pharmacy, and household brands.",
       "magnitude": "high"
     },
     {
-      "topic": "Post-holiday volume decay pattern",
-      "insight": "7-day GMV peaked at $98,323 on Dec 24 and has not recovered above $89,910 since; rollover troughs have stepped down five consecutive days to a new floor of $70,270 on Dec 29. CMOs evaluating seasonal reach should note that holiday-period verified purchase density is materially higher than post-holiday baseline.",
+      "topic": "Peak demand window identified",
+      "insight": "The Dec 22–25 period produced four consecutive sessions exceeding 2,000 receipts, peaking at $98,323 in 7-day GMV on Dec 24 — the highest throughput on record. Brands planning holiday or Q4 measurement campaigns now have a confirmed high-water behavioral window against which to benchmark future activations.",
       "magnitude": "high"
     },
     {
-      "topic": "Receipt velocity as a demand proxy",
-      "insight": "Token velocity running at 0.541x week-over-week with acceleration above 1.0x signals the post-holiday slowdown is normalizing rather than breaking structurally — but throughput is still at roughly 54% of pre-Christmas pace, meaning audience reach via verified receipts is seasonally compressed right now.",
+      "topic": "Post-holiday demand compression",
+      "insight": "7-day GMV troughs fell from $83K on Dec 25 to $65.5K by Dec 30, a 21% floor decline over six sessions — consistent with post-holiday receipt submission slowdown, not platform attrition. The Dec 31 trough stabilized within 0.5% of Dec 30, suggesting the compression may be bottoming rather than accelerating.",
       "magnitude": "medium"
     },
     {
-      "topic": "Digital and SaaS receipt expansion",
-      "insight": "DKIM vendor coverage now includes Amazon, Anthropic, OpenAI, Paddle, Stripe, and Gumroad alongside physical retail — opening a verified-purchase signal for software and subscription categories where purchase proof has historically been unavailable to brand advertisers.",
-      "magnitude": "high"
+      "topic": "Digital receipt category expansion",
+      "insight": "DKIM verification has been extended to digital and SaaS vendors including Amazon, Anthropic, OpenAI, Paddle, and Stripe — moving the corpus beyond physical retail into subscription and software spend. This broadens the verified audience beyond grocery into tech-adjacent consumer segments, though it will pull average ticket size lower as smaller digital transactions accumulate.",
+      "magnitude": "medium"
     },
     {
-      "topic": "Four consecutive 2,000-receipt sessions as engagement ceiling signal",
-      "insight": "The Dec 22–25 run of four consecutive sessions exceeding 2,000 receipts has not been replicated; Dec 26–29 peaks are stuck in the 1,812–1,849 range. For brands planning cookieless audience activation, this establishes a current realistic ceiling on daily verified-purchase reach within the network.",
+      "topic": "Intraday submission pattern",
+      "insight": "Receipt submissions follow a consistent daily cadence: trough at 00:15, partial recovery by 04:15, peak near 20:15. For brands or measurement partners considering real-time activation against verified purchase signals, this curve defines the operational window — late evening is when the data is freshest and most complete.",
       "magnitude": "medium"
     }
   ]
