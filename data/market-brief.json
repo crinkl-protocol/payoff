@@ -1,34 +1,34 @@
 {
-  "updatedAt": "2026-12-31T09:45:15.821Z",
+  "updatedAt": "2027-01-02T01:45:13.877Z",
   "insights": [
     {
       "topic": "Verified purchase corpus scale",
-      "insight": "Crinkl has confirmed 119,619 receipts totaling $5.65M in cumulative GMV since January 2026 — a live, growing ledger of cryptographically verified transactions, not modeled audiences. For brands evaluating cookieless alternatives, this is the difference between a panel estimate and a proof of purchase.",
+      "insight": "Crinkl has confirmed $5.65M in cumulative GMV across 119,619 cryptographically verified receipts as of late December 2026 — a corpus large enough to support statistically meaningful purchase-pattern analysis across grocery and mixed retail.",
       "magnitude": "high"
     },
     {
-      "topic": "Receipt as targeting primitive",
-      "insight": "The average confirmed ticket is $47.25, consistent with grocery and mixed retail — categories where probabilistic targeting has historically underperformed because purchase intent is high-frequency and hard to infer from browse behavior. A verified receipt corpus in this range is directly addressable for CPG, pharmacy, and household brands.",
+      "topic": "Deterministic vs. probabilistic targeting gap",
+      "insight": "The platform's core data asset is DKIM-verified purchase confirmation — a cryptographic proof that a transaction occurred, not a behavioral inference — which is a materially different signal quality than cookie-based or contextual targeting.",
       "magnitude": "high"
     },
     {
-      "topic": "Peak demand window identified",
-      "insight": "The Dec 22–25 period produced four consecutive sessions exceeding 2,000 receipts, peaking at $98,323 in 7-day GMV on Dec 24 — the highest throughput on record. Brands planning holiday or Q4 measurement campaigns now have a confirmed high-water behavioral window against which to benchmark future activations.",
+      "topic": "Post-holiday demand compression and recovery",
+      "insight": "7-day GMV troughed at $65.5–65.8K on Dec 30–31 after peaking at an all-time record of $98,323 on Dec 24, then rebounded 20% at the Jan 1 UTC rollover to $81,428 — confirming seasonal suppression rather than structural demand loss.",
       "magnitude": "high"
     },
     {
-      "topic": "Post-holiday demand compression",
-      "insight": "7-day GMV troughs fell from $83K on Dec 25 to $65.5K by Dec 30, a 21% floor decline over six sessions — consistent with post-holiday receipt submission slowdown, not platform attrition. The Dec 31 trough stabilized within 0.5% of Dec 30, suggesting the compression may be bottoming rather than accelerating.",
+      "topic": "Receipt volume ceiling reset",
+      "insight": "The Dec 22–25 window produced four consecutive sessions above 2,000 receipts — a threshold never reached before or since — establishing a proven upper-bound on user submission behavior that brands can use to size audience reachability.",
       "magnitude": "medium"
     },
     {
-      "topic": "Digital receipt category expansion",
-      "insight": "DKIM verification has been extended to digital and SaaS vendors including Amazon, Anthropic, OpenAI, Paddle, and Stripe — moving the corpus beyond physical retail into subscription and software spend. This broadens the verified audience beyond grocery into tech-adjacent consumer segments, though it will pull average ticket size lower as smaller digital transactions accumulate.",
+      "topic": "Average ticket and category mix",
+      "insight": "The cumulative average ticket sits at approximately $47.25, consistent with a grocery-and-mixed-retail corpus; planned expansion into digital and SaaS receipt categories (Amazon, OpenAI, Stripe, Paddle) will compress this figure and broaden the addressable audience profile.",
       "magnitude": "medium"
     },
     {
-      "topic": "Intraday submission pattern",
-      "insight": "Receipt submissions follow a consistent daily cadence: trough at 00:15, partial recovery by 04:15, peak near 20:15. For brands or measurement partners considering real-time activation against verified purchase signals, this curve defines the operational window — late evening is when the data is freshest and most complete.",
+      "topic": "Token velocity as a leading demand indicator",
+      "insight": "Token velocity recovered to 0.668x week-over-week by Jan 1 after hitting a cycle low of 0.496x on Dec 31 — three consecutive sessions of improvement, making velocity a trackable leading indicator of user engagement ahead of GMV movements.",
       "magnitude": "medium"
     }
   ]
